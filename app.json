@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Smart Expense Tracker",
+    "slug": "smart-expense-tracker-india",
+    "scheme": "smartexpense",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-notifications"
+    ],
+    "android": {
+      "package": "com.smartexpense.india",
+      "permissions": [
+        "RECEIVE_SMS",
+        "READ_SMS",
+        "POST_NOTIFICATIONS",
+        "READ_CONTACTS"
+      ]
+    },
+    "extra": {
+      "apiUrl": "http://localhost:4000/api"
+    }
+  }
+}
